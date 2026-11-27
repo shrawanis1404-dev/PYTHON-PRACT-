@@ -1,4 +1,4 @@
-#count occurence of substring/char in given SyntaxWarning
+#count occurence of substring/char in given String
 st="SHRAWANI"
 print(st.count('A'))
 #replace a substring with another string/char
